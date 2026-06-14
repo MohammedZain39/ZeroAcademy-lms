@@ -1,0 +1,54 @@
+body{
+    background:#121212;
+    color:white;
+}
+
+.card{
+    background:#1e1e1e;
+    color:white;
+    border:none;
+}
+
+.navbar{
+    background:#0d1117 !important;
+}
+
+.form-control{
+    background:#2d2d2d;
+    color:white;
+    border:none;
+}
+
+.form-control:focus{
+    background:#2d2d2d;
+    color:white;
+}
+
+.btn-primary{
+    background:#2563eb;
+}
+
+.light-mode{
+    background:white !important;
+    color:black !important;
+}
+
+.light-mode .card{
+    background:white !important;
+    color:black !important;
+}
+
+.light-mode .navbar{
+    background:#f8f9fa !important;
+}
+
+.light-mode .navbar-brand,
+.light-mode .navbar a,
+.light-mode .navbar span{
+    color:black !important;
+}
+
+.dark-mode{
+    background:#121212 !important;
+    color:white !important;
+}

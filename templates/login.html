@@ -44,18 +44,6 @@
                             required>
 
                         <button
-                            type="button"
-                            class="btn btn-outline-secondary"
-                            onclick="togglePassword()">
-
-                            👁
-
-                        </button>
-
-
-
-
-                        <button
                             type="submit"
                             class="btn btn-primary w-100">
 
@@ -98,27 +86,6 @@ window.onload = function(){
     if(localStorage.getItem("theme")=="light"){
 
         document.body.classList.add("light-mode");
-
-    }
-
-}
-
-</script>
-<script>
-
-function togglePassword(){
-
-    let password =
-        document.getElementById("password");
-
-    if(password.type === "password"){
-
-        password.type = "text";
-
-    }
-    else{
-
-        password.type = "password";
 
     }
 
